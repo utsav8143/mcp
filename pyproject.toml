@@ -1,0 +1,21 @@
+[project]
+name = "MCPDemo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "utsav8143", email = "utsav8143@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "langchain-groq>=1.2.1",
+    "langchain-mcp-adapters>=0.3.2",
+    "langgraph>=1.3.5",
+    "mcp>=1.30.0",
+]
+
+[project.scripts]
+mcp = "mcp:main"
+
+[tool.uv]
+package = false
